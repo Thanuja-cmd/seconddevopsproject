@@ -1,0 +1,26 @@
+cat > README.md <<'EOF'
+# Second DevOps Project
+
+## Project Overview
+This is my second DevOps practice project.
+
+## Technologies Used
+- Linux
+- Git
+- GitHub
+- AWS EC2
+- Shell Scripting
+- DevOps
+
+## Project Objectives
+1. Learn Git commands.
+2. Create and manage Git branches.
+3. Push code from AWS EC2 to GitHub.
+4. Understand version control.
+
+## Author
+Thanuja
+
+## Status
+Learning DevOps.
+EOF
